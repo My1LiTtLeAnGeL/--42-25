@@ -1,0 +1,9 @@
+inventory = ["меч", "щит", "зелье"]
+levels = [{ id = 1, enemies = 5 }, { id = 2, enemies = 10 }, { id = 3, enemies = 25 }]
+
+[player]
+title = "Рыцарь Артур"
+hp = 200
+mana = 80
+gold = 25
+speed = 8
